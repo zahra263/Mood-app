@@ -1,0 +1,18 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial;
+}
+#content{
+    text-align: center;
+}
+button{
+    padding: 10px 20px;
+    margin: 10px;
+    cursor: pointer;
+}
